@@ -1,0 +1,71 @@
+# Changelog
+
+## 27.2
+
+Videos and audio in any format now play within about a second, HDR is handled properly everywhere, and subtitles are here.
+
+**Playback**
+- HDR videos, HEVC videos on PCs without the HEVC extension, AVI, WMV, MPEG and other formats start playing almost straight away instead of after the whole file is converted, and you can seek anywhere
+- HDR videos play in real HDR at full resolution when Windows HDR is on, and switch over on their own if you turn HDR on or off while one is playing
+- With HDR off, HDR videos show natural colours that closely match the SDR version instead of looking grey and washed out
+- Subtitles: pick any subtitle track in the file, or an .srt, .vtt or .ass file next to it, with the new CC button (or press C). Forced subtitles come on by themselves, and DVD and Blu-ray picture subtitles are drawn into the video
+- Old interlaced video (DVDs, TV recordings) plays smoothly instead of with comb lines
+- Dolby Vision videos without an HDR fallback play with the right colours instead of green and purple
+- Long WMA, ALAC, APE and other audio files start playing straight away instead of after a wait
+- Extra audio tracks start in a moment, and actually play: they were silent before, as was the sound of videos with AC-3 or DTS audio
+- When a video or recording is converted as it plays, the seek bar and the editor timeline show which parts are ready, so you can see where seeking is instant. More of what you have watched stays ready
+- Long videos and recordings pick up where you left off, with a Start over button
+- Quick Look plays every format Slicer does, instead of showing a still frame or staying silent
+- Opens more formats: MXF, RealMedia, DV, DivX, Monkey's Audio, WavPack, DTS, M4B audiobooks, PSD, JPEG 2000, QOI and more
+
+**HDR photos**
+- HDR photos (AVIF, JPEG XL, HEIC, PNG) show in real HDR when Windows HDR is on, and with natural colours otherwise
+
+**Editing and export**
+- Exporting an HDR video no longer gives a washed-out file: it is converted to normal colours that look right everywhere, or kept as real HDR with the new Keep HDR option (HEVC, AV1, VP9 or ProRes). Keep HDR is on by default when you're using an HDR screen
+- Subtitles are kept when you export, moved to match your cuts and speed changes (text subtitles, in MP4, MOV, MKV and WebM)
+- Keep HDR exports carry the video's brightness information, so HDR screens show them as intended, and normal exports no longer carry it by mistake
+- Interlaced videos are deinterlaced when exported
+- Long videos and audio in formats the browser can't play open in the editors straight away instead of after converting the whole file, and every audio track is ready in about a second
+- Saving without re-encoding into another file type no longer fails when the video has subtitles
+- Saved frames, thumbnails and seek-bar previews of HDR videos have the right colours
+
+**Speed and reliability**
+- The first file opened after Windows starts opens faster
+- Photos and videos start loading while Slicer reads the file's details
+- TIFF, HEIC and other converted photos open about twice as fast
+- If Slicer crashes or is ended from Task Manager, its conversions stop too, and leftover temporary files are cleaned up the next time it starts
+- The zoom percentage for videos is correct when they first open
+
+**Layout**
+- In a small window the editor toolbar shows icons only instead of buttons covering the tool switcher
+- With display scaling above 100 %, the window can no longer be made smaller than the layout fits, and opens at a sensible size on large screens
+- Album art no longer runs under the title bar in a short window, and is square in the audio editor
+- The GIF frame strip's scrollbar no longer covers the frame numbers
+- Settings descriptions have more room instead of wrapping onto many short lines
+- The Settings icon is no longer lopsided
+
+## 27.1
+
+Slicer can now update itself.
+
+- Slicer checks for new versions once a day and offers to install them in one click
+- Check for updates any time in Settings, or turn automatic checks off
+- Install from file in Settings installs a Slicer zip you downloaded
+
+## 27.0.1
+
+This update adds Windows 10 support and includes bug fixes and improvements.
+
+- Windows 10 support
+- Slicer offers to install the WebView2 Runtime if it's missing
+- Video previews in Recent no longer appear black
+- Compress to size shows when MP3 can't reach the target and how big the file will be
+- M4A and Opus exports can use higher bitrates for large targets
+- Fixed dropdown arrows sliding when hovering on the export page
+- Smoother hovering over the editor timeline
+- Pressing Space while typing in File Explorer's search box no longer opens Quick Look
+
+## 27.0
+
+First release.

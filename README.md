@@ -23,6 +23,8 @@ A fast media viewer, editor and compressor for Windows.
 
 ## Updating
 
+See what's new in each version in [CHANGELOG.md](CHANGELOG.md), or on the [releases page](https://github.com/ServerNoob/Slicer-releases/releases).
+
 Slicer checks for new versions once a day and offers to install them. Click **Update now** and it restarts on the new version. You can also go to **Settings → Updates** to check now, turn automatic checks off, or use **Install from file…** with a zip downloaded from this page.
 
 ## License
