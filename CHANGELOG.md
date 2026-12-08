@@ -26,7 +26,7 @@ Videos and audio in any format now play within about a second, HDR is handled pr
 - Subtitles are kept when you export, moved to match your cuts and speed changes (text subtitles, in MP4, MOV, MKV and WebM)
 - Keep HDR exports carry the video's brightness information, so HDR screens show them as intended, and normal exports no longer carry it by mistake
 - Interlaced videos are deinterlaced when exported
-- Long videos and audio in formats the browser can't play open in the editors straight away instead of after converting the whole file, and every audio track is ready in about a second
+- Long videos and audio in formats like WMV, AVI, WMA or ALAC open in the editors straight away instead of after converting the whole file, and every audio track is ready in about a second
 - Saving without re-encoding into another file type no longer fails when the video has subtitles
 - Saved frames, thumbnails and seek-bar previews of HDR videos have the right colours
 
