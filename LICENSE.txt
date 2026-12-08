@@ -1,0 +1,26 @@
+Slicer License
+
+Copyright (c) 2026 ServerNoob. All rights reserved.
+
+Slicer is free. You may download it from the official releases page
+(https://github.com/ServerNoob/Slicer-releases/releases), install it on any number
+of computers you use, and use it for any purpose, including commercial work. Files
+you make with Slicer are yours.
+
+You may not:
+- sell Slicer, or charge for access to it;
+- share modified copies of Slicer, or publish Slicer under another name;
+- reverse engineer, decompile or disassemble Slicer, except where the law allows it
+  regardless of this limit;
+- host Slicer for download somewhere else. Share a link to the releases page instead,
+  so people get the official version and its updates.
+
+Slicer comes with third-party components (FFmpeg and Microsoft WebView2), which are
+covered by their own licenses, not by this one. See THIRD-PARTY-NOTICES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
