@@ -1,5 +1,15 @@
 # Changelog
 
+## 27.2.1
+
+You can now view different photos, videos and audio in separate Slicer windows.
+
+- Files opened from File Explorer open in their own window. An empty Slicer window is used first
+- Ctrl+N opens a new window, and Ctrl+Shift+O opens a file in a new window
+- Ctrl+click or middle-click a file in Recent to open it in a new window
+- Choose whether files from File Explorer open in a new window or the same window in Settings
+- New window in the tray menu when Quick Look is on
+
 ## 27.2
 
 Videos and audio in any format now play within about a second, HDR is handled properly everywhere, and subtitles are here.
