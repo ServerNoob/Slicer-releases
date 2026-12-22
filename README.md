@@ -18,7 +18,7 @@ A fast media viewer, editor and compressor for Windows.
 ## Requirements
 
 - Windows 10 (version 1809 or later) or Windows 11, 64-bit
-- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0). Windows offers to install it the first time you open Slicer if it's missing.
+- FFmpeg. Slicer uses the one on your PC, or downloads it the first time it starts.
 - WebView2 Runtime. It comes with Windows 11, and Slicer offers to install it on Windows 10.
 
 ## Updating
@@ -29,6 +29,6 @@ Slicer checks for new versions once a day and offers to install them. Click **Up
 
 ## License
 
-Slicer is free to use. See [LICENSE.txt](LICENSE.txt). It includes FFmpeg, which is licensed under the GPLv3; see `THIRD-PARTY-NOTICES.txt` in the download.
+Slicer is free to use. See [LICENSE.txt](LICENSE.txt). It uses FFmpeg, a separate program licensed under the GPLv3; see `THIRD-PARTY-NOTICES.txt` in the download.
 
 Found a problem? [Open an issue](https://github.com/ServerNoob/Slicer-releases/issues).
