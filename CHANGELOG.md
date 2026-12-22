@@ -1,5 +1,9 @@
 # Changelog
 
+## 27.3.2
+
+- The recording bar and the card with the finished recording or screenshot now look like the rest of Slicer: the same glass, buttons, icons and font. They follow your light or dark theme, and fade in and out
+
 ## 27.3.1
 
 - The bar that pauses and stops a recording, and the card with the finished recording or screenshot, didn't appear on some PCs. They are now drawn by Slicer itself instead of a web page
