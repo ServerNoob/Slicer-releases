@@ -1,5 +1,48 @@
 # Changelog
 
+## 27.3
+
+Slicer is rewritten from the ground up in Rust, with a real multi-track editor and a screenshot and recording tool.
+
+**Screenshots and recording**
+- Take a screenshot or record the screen from the start page, the tray menu, or with keys from anywhere (Alt+Shift+S and Alt+Shift+R, off until you turn them on in Settings, and you can choose your own)
+- Point at a window, or a part of one, and click. Or drag any area, or press F for the full screen. Scroll to pick a smaller or larger part
+- Exact areas: a magnifier with the colour under the mouse, handles, arrow keys, fixed shapes, snapping to windows, and the same area as last time
+- Draw arrows, boxes, text and highlights, or hide things with blur and pixelate, before you copy, save, edit or pin it on the screen. Copy the text in a picture too
+- Record as MP4 or GIF, with the PC's sound and your microphone, pause and go on, and a countdown. The controls aren't in the recording
+- Wait 3, 5 or 10 seconds first, to capture an open menu
+
+**Video and audio editor**
+- The sound of a video is its own track: cut parts out of it, move it, or take it apart from the picture
+- Put other videos and pictures between parts of your video, or on layers on top of it, and move, resize and turn them in the preview
+- As many layers and sound tracks as you like, and drag pieces between them
+
+**File Explorer**
+- Even the smallest icons show a preview of your photos and videos instead of the Slicer icon
+- The Slicer icon in the corner of bigger previews is gone. Turn it back on in Settings
+- Audio without a cover shows a shining CD, and videos and photos without a preview get an icon in the same style
+- Files without an extension are recognised by what is in them, in Slicer and in Quick Look
+
+**Quick Look**
+- Nothing is cut off any more when the window is small, and the title bar no longer covers the top of pictures
+
+**Everything else**
+- Slicer no longer needs .NET, and no longer comes with FFmpeg: it uses the one on your PC, or sets it up the first time it starts
+- Opening pages and panels no longer makes the whole window lay itself out again, so animations run smoothly
+
+**Fixes**
+- Removing the location from a photo could damage data next to it
+- Exporting could stop with an error when a piece was shorter than a thousandth of a second
+- Undo and redo lost added audio
+- The photo editor could think unsaved changes were saved
+- Drawings on photos had a different shadow in the exported file than in the preview
+- The preview of a fade was wrong at other speeds
+- Videos with non-square pixels were shown stretched in the editor
+- Cropping a video darkened the whole window
+- Opening a file while another one was still opening did nothing
+- A video that couldn't be converted while playing was tried again without end
+- TypeScript files (.ts) were taken for videos in Quick Look
+
 ## 27.2.1
 
 You can now view different photos, videos and audio in separate Slicer windows.
