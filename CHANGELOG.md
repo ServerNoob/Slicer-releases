@@ -1,5 +1,14 @@
 # Changelog
 
+## 27.3.1
+
+- The bar that pauses and stops a recording, and the card with the finished recording or screenshot, didn't appear on some PCs. They are now drawn by Slicer itself instead of a web page
+- While you record a part of the screen, everything around it is darker, instead of a red frame around it
+- Choosing an area no longer shows colour codes. The magnifier only comes up while you draw or resize an area, and picking a colour is a tool of its own: press C, or use its button at the top, then click
+- When another program already uses the screenshot or recording keys, Settings says which one it probably is, and suggests keys that are free
+- Updating from a version that came with FFmpeg removes that copy when your PC has its own FFmpeg on PATH that can do everything Slicer needs. Otherwise Slicer keeps using it
+- Settings no longer scrolls sideways
+
 ## 27.3
 
 Slicer is rewritten from the ground up in Rust, with a real multi-track editor and a screenshot and recording tool.
