@@ -1,5 +1,17 @@
 # Changelog
 
+## 27.3.3
+
+- Quick Look and the recording bar and card are now made of the same liquid glass as the rest of Slicer: you see the windows behind them, blurred and bent at the rim, and the glass follows along smoothly when something moves there. Quick Look also follows your light or dark theme now
+- The bars for choosing what to capture are liquid glass too, and follow your theme
+- Rename tracks in the video and audio editor: click a track's name. The names are for you while you edit, and aren't written into the exported file
+- Videos and music in the viewer now play straight to the speakers, like in other players. Before, everything went through a mixer, which could leave a video silent if it didn't start. If you turned the sound off earlier, Slicer says so when a file opens
+- The recording bar and card now show up in Parsec and other programs that share your screen. Only while the bar lies over the area being recorded, or while you record a whole screen, it stays hidden from them, because it would end up in the recording too
+- Cropping a photo no longer darkens the part you keep
+- Photos are centred in Markup, and the tools and colours no longer cover them
+- The file name in the viewer is readable over any picture, and is no longer cut short in the editors when the window is small
+- Small grey text is easier to read in both themes, and Settings is tidier
+
 ## 27.3.2
 
 - The recording bar and the card with the finished recording or screenshot now look like the rest of Slicer: the same glass, buttons, icons and font. They follow your light or dark theme, and fade in and out
