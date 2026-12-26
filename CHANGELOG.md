@@ -1,5 +1,22 @@
 # Changelog
 
+## 27.3.4
+
+- Photos, videos and music open again. On PCs with a recent version of Microsoft's WebView2, Slicer said "This file can't be shown"
+- Files on network folders, and on drives you plug in while Slicer is open, open too
+- Throwing a recording away with the trash button is instant. It used to say "Saving…" for a few seconds first
+- When FFmpeg was installed with Chocolatey or Scoop, a recording you threw away could go on in the background, and so could an export you cancelled. Both now really stop
+- Recordings with the PC's sound, the microphone and a pause could fail to save with FFmpeg 9
+- If a recording ends by itself, or can't go on after a pause, what was recorded until then is saved, and the card tells you
+- Pressing Stop while a recording is still starting cancels it right away
+- A screenshot or recording started a few seconds after the last one no longer closes by itself
+- Updating while you record saves the recording first, and Slicer warns you when other windows with files in them would close
+- Edits you make while a file is being exported no longer count as saved
+- Saving a copy of a file from a network folder puts it next to the original. It ended up in a wrong place
+- The open file is no longer listed twice when it's at the top of a drive, like a USB stick
+- If saving over a GIF, AVIF or TIFF fails, the old file stays as it was
+- Removing the location from a photo also removes the copy that Lightroom and other programs store
+
 ## 27.3.3
 
 - Quick Look and the recording bar and card are now made of the same liquid glass as the rest of Slicer: you see the windows behind them, blurred and bent at the rim, and the glass follows along smoothly when something moves there. Quick Look also follows your light or dark theme now
