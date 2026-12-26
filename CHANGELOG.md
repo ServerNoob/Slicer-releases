@@ -1,5 +1,10 @@
 # Changelog
 
+## 27.3.5
+
+- If you chose Slicer with "Open with" and "Always", File Explorer now shows the same as when you choose it in Windows' Default apps: small previews in the list, details and small icons layouts, and the CD for music without a cover
+- The Slicer icon in the corner of video previews is gone for those files too, unless you turn it on in Settings
+
 ## 27.3.4
 
 - Photos, videos and music open again. On PCs with a recent version of Microsoft's WebView2, Slicer said "This file can't be shown"
