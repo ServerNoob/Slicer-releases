@@ -1,34 +1,51 @@
-# Slicer
+<p align="center"><img src="images/icon.png" width="96" alt="Slicer icon"></p>
+<h1 align="center">Slicer</h1>
+<p align="center">View, edit and compress your photos, videos and music on Windows, and record your screen.</p>
 
-A fast media viewer, editor and compressor for Windows.
+![The video editor: a sunset video with a photo on top, and a timeline with video, photo and music tracks](images/hero.png)
 
-- View photos, videos, audio and GIFs
-- Trim, crop and adjust video, audio, photos and GIFs
-- Compress a video to a target file size
-- Export to common formats and edit metadata
-- Quick Look: press Space on a file in File Explorer to preview it
+**[Download the latest version](https://github.com/ServerNoob/Slicer-releases/releases/latest)** · free, for Windows 10 and 11
 
-## Download
+## What you can do
 
-1. Go to the [latest release](https://github.com/ServerNoob/Slicer-releases/releases/latest).
-2. Under **Assets**, download `Slicer-<version>.zip` (not the `-update.zip`, which is what Slicer uses to update itself).
-3. Right-click the zip, choose **Extract All**, and put the `Slicer` folder somewhere you own, like Documents.
-4. Open `Slicer.exe`. To add it to the Start menu, turn on **Start menu shortcut** in Settings.
+### Edit videos and music
 
-## Requirements
+Cut, split, crop and speed up. Put other videos and pictures in between or on top, and add music on tracks of its own. When you've only trimmed a video, saving is instant and loses no quality.
 
-- Windows 10 (version 1809 or later) or Windows 11, 64-bit
-- FFmpeg. Slicer uses the one on your PC, or downloads it the first time it starts.
-- WebView2 Runtime. It comes with Windows 11, and Slicer offers to install it on Windows 10.
+### Get a video under a size limit
 
-## Updating
+Pick 8, 10, 25 MB or any other size, and Slicer works out the best quality that fits. You can also save as MP4, MOV, MKV, WebM, GIF, MP3 and more.
 
-See what's new in each version in [CHANGELOG.md](CHANGELOG.md), or on the [releases page](https://github.com/ServerNoob/Slicer-releases/releases).
+![Compressing a video to 10 MB](images/compress.png)
 
-Slicer checks for new versions once a day and offers to install them. Click **Update now** and it restarts on the new version. You can also go to **Settings → Updates** to check now, turn automatic checks off, or use **Install from file…** with a zip downloaded from this page.
+### Look at almost anything
 
-## License
+Photos, videos, music and GIFs open in one viewer, and the arrow keys go through the folder. Turn on Quick Look, and pressing Space on a file in File Explorer shows it without opening it.
 
-Slicer is free to use. See [LICENSE.txt](LICENSE.txt). It uses FFmpeg, a separate program licensed under the GPLv3; see `THIRD-PARTY-NOTICES.txt` in the download.
+![A photo in the viewer, with the other files in its folder below](images/viewer.png)
 
-Found a problem? [Open an issue](https://github.com/ServerNoob/Slicer-releases/issues).
+### Mark up photos
+
+Draw arrows, shapes and text, hide things with blur, crop, and adjust the colours.
+
+![An arrow, a circle and text drawn on a photo](images/markup.png)
+
+### Take screenshots and record your screen
+
+Capture a window, any area or the whole screen. Record as a video or a GIF, with your PC's sound and your microphone if you want.
+
+## Get it running
+
+1. On the [latest release](https://github.com/ServerNoob/Slicer-releases/releases/latest), under **Assets**, download `Slicer-<version>.zip`. The one ending in `-update.zip` is for Slicer itself.
+2. Right-click the zip, choose **Extract All**, and put the `Slicer` folder somewhere you want to keep it, like Documents.
+3. Open `Slicer.exe`. Windows may say it doesn't know the app: click **More info**, then **Run anyway**.
+
+The first time, Slicer downloads FFmpeg, which it needs to read and save videos, unless your PC already has it. Slicer can put itself in the Start menu: turn on **Start menu shortcut** in Settings.
+
+## Good to know
+
+- Needs 64-bit Windows 10 (version 1809 or later) or Windows 11. On Windows 10, Slicer may offer to install Microsoft's free WebView2 first.
+- Your files stay on your PC. Slicer only goes online to check for a new version once a day, which you can turn off in Settings, and to download updates or FFmpeg.
+- New versions install with one click. [See what's new](CHANGELOG.md).
+
+Found a problem? [Open an issue](https://github.com/ServerNoob/Slicer-releases/issues). Slicer is free to use under [its license](LICENSE.txt).
