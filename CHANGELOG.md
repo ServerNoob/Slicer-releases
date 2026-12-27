@@ -1,5 +1,13 @@
 # Changelog
 
+## 27.3.6
+
+- Recording starts right after you click Record. The countdown is now off unless you choose one with the clock button, and Slicer no longer waits for slow sound devices, like some wireless headsets
+- Screens that are turned upright can be recorded again
+- When the mouse pointer is left out of a recording or screenshot, its button shows a crossed-out arrow
+- The glow around the Record button and other lit buttons stays inside the bar they're on
+- The light that follows the mouse over the glass is dimmer
+
 ## 27.3.5
 
 - If you chose Slicer with "Open with" and "Always", File Explorer now shows the same as when you choose it in Windows' Default apps: small previews in the list, details and small icons layouts, and the CD for music without a cover
