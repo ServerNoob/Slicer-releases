@@ -1,5 +1,19 @@
 # Changelog
 
+## 27.4
+
+- The drawing tools for screenshots and photos are new, and work the same in both
+- The pen, highlighter, lines and arrows show a circle under the mouse, in the size and colour they will draw with
+- Blur and pixelate show their box and the effect while you drag
+- Drag a box for text, and it wraps inside. Or just click and type, as before
+- The highlighter goes straight and level when your line is nearly straight, and you can see it on dark pictures too
+- Shapes, lines, text and blurred areas stay selected after you draw them: move them, resize them, change their colour or press Delete. The Select tool picks up anything you drew earlier
+- Screenshots have the Select, Line and Eraser tools too
+- Each tool remembers its own colour and size. Press [ or ] to change the size, and hold Shift for straight lines
+- Pixelate covers the whole area evenly. It used to leave only a few blocks
+- Pressing Esc while you draw on a screenshot, or drawing next to the area, no longer throws away everything you drew
+- The highlighter looks the same in the photo editor as in the saved photo
+
 ## 27.3.6
 
 - Recording starts right after you click Record. The countdown is now off unless you choose one with the clock button, and Slicer no longer waits for slow sound devices, like some wireless headsets
