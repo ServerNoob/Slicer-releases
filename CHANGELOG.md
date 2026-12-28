@@ -1,5 +1,13 @@
 # Changelog
 
+## 27.4.1
+
+- Files are free again as soon as you close them. FFmpeg could keep running after you closed a window or left the editor, and Windows then wouldn't let you move or delete the file
+- Moving a file to the Recycle Bin in Slicer waits until the file is free, instead of sometimes failing
+- Quick Look lets go of videos and music when you close it
+- Closing a window while it's saving a file asks you first
+- Scrolling to zoom works next to the controls at the bottom too, and so do dragging and double-clicking
+
 ## 27.4
 
 - The drawing tools for screenshots and photos are new, and work the same in both
