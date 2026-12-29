@@ -1,5 +1,12 @@
 # Changelog
 
+## 27.4.2
+
+- The preview in the video editor no longer turns black while you drag through a video, and shows more pictures on the way
+- It no longer blinks black when you cut something out, or when playback goes from one piece to the next
+- Large pictures on the timeline appear once they're loaded, instead of leaving the preview empty until then
+- The viewer keeps showing the video while it saves its details or turns on picture subtitles
+
 ## 27.4.1
 
 - Files are free again as soon as you close them. FFmpeg could keep running after you closed a window or left the editor, and Windows then wouldn't let you move or delete the file
