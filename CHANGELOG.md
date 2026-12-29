@@ -1,5 +1,12 @@
 # Changelog
 
+## 27.5
+
+- File Explorer shows your videos inside a shiny piece of film, like the icon for videos without a preview. It takes the place of Windows' black film strip, and upright videos get upright film
+- Songs with a cover show it as a sleeve, with the CD sliding out from behind it
+- The small icons in lists and details have the same look
+- This goes for file types that open with Slicer. Previews that Windows already made are refreshed once after the update, and videos again when you switch between light and dark mode
+
 ## 27.4.2
 
 - The preview in the video editor no longer turns black while you drag through a video, and shows more pictures on the way
