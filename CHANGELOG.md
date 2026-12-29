@@ -1,5 +1,10 @@
 # Changelog
 
+## 27.5.1
+
+- Videos in File Explorer have their border again. After updating to 27.5, those outside Desktop, Downloads, Videos, Music and Pictures could have none at all
+- Previews that Windows already made now get the new look on all your drives, starting with the folders you have open. This happens once, in the background, and can take a few minutes
+
 ## 27.5
 
 - File Explorer shows your videos inside a shiny piece of film, like the icon for videos without a preview. It takes the place of Windows' black film strip, and upright videos get upright film
