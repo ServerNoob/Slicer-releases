@@ -1,5 +1,20 @@
 # Changelog
 
+## 27.6
+
+- Save in the editor replaces the file you are working on. The original goes to the Recycle Bin on your PC's own drives. Ctrl+Shift+S saves a copy instead
+- Set In, Set Out, splitting and cutting out a part follow exactly the frame you see. Before, a few extra frames could stay in
+- GIF editor: delete all frames before (I) or after (O) the one you see, or keep only the selected ones (K)
+- GIF editor: crop, turn and mirror, write text on the frames, set the length of the whole animation, join repeated frames, and choose the largest file size
+- GIF editor: save as MP4, save single frames as pictures, and right-click a frame for more
+- Video editor: new looks, hold \ to compare with the original colours, and any speed from 0.25× to 4×
+- Photo editor: copy a look and paste it on another photo
+- Raising the contrast no longer turns bright areas grey in the saved video, and very strong colours can be saved
+- Flipping and the crop's shape stay right after you turn a video or photo
+- Saving the frame you see in the viewer no longer saves the next one
+- Photos keep their details, such as the date and camera, when you save them
+- Transparent parts of a picture become white instead of black in a JPEG
+
 ## 27.5.1
 
 - Videos in File Explorer have their border again. After updating to 27.5, those outside Desktop, Downloads, Videos, Music and Pictures could have none at all
