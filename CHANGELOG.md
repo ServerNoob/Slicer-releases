@@ -1,5 +1,12 @@
 # Changelog
 
+## 27.7
+
+- Screenshots and recordings: turn snapping to windows and the taskbar on or off with the magnet in the bar, or with S. Hold Alt to switch it for a moment
+- The highlighted area is no longer covered by a pale colour, and its outline is lighter, so you see everything behind it
+- The area has the same bar handles as the crop tool, instead of circles
+- The corners of the crop tool no longer show a seam
+
 ## 27.6.1
 
 - Saving a long GIF recording of your screen needs much less memory
