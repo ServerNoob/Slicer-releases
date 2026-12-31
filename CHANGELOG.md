@@ -1,5 +1,9 @@
 # Changelog
 
+## 27.6.1
+
+- Saving a long GIF recording of your screen needs much less memory
+
 ## 27.6
 
 - Save in the editor replaces the file you are working on. The original goes to the Recycle Bin on your PC's own drives. Ctrl+Shift+S saves a copy instead
