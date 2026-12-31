@@ -10,7 +10,7 @@
 
 ### Edit videos and music
 
-Cut, split, crop and speed up. Put other videos and pictures in between or on top, and add music on tracks of its own. When you've only trimmed a video, saving is instant and loses no quality.
+Cut, split, crop and speed up. Put other videos and pictures in between or on top, and add music on tracks of its own. Cuts follow exactly the frame you see, and Save replaces the file you're working on. The original goes to the Recycle Bin on your PC's own drives.
 
 ### Get a video under a size limit
 
